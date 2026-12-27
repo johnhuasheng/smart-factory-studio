@@ -1,3 +1,23 @@
+# 智造世界
+
+在三维工厂编辑器中摆放设备、搭建输送线与分流机构，用颜色分拣工作站观察物料从投放到收件的全过程。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/smart-factory-studio/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/smart-factory-studio/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [平台文档](https://github.com/johnhuasheng/smart-factory-studio/tree/main/docs)
+- [设备与场景](https://github.com/johnhuasheng/smart-factory-studio/tree/main/src)
+- [测试说明](https://github.com/johnhuasheng/smart-factory-studio/blob/main/TESTING.md)
+
+手机可查看项目介绍。在线操作建议使用电脑，部分交互依赖键盘、鼠标或 WebGL。
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 智造世界 · Smart Factory Studio
 
 Windows 桌面浏览器中的本地工业自动化实验平台。默认打开颜色分拣工作站，点 **运行仿真** 即可观察投料、颜色检测、分流、机械臂移载和末端收件。左侧的设备预览、中央三维装配和控制柜 GLB 均由项目中的原创几何模型生成。
